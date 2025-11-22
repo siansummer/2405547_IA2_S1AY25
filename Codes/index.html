@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlowRoute - Home</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <img src="../Assets/logo.png" alt="GlowRoute Logo" width="140">
+    </a>
+    <ul class="nav-links">
+      <li><span id="welcome-msg"></span></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+      <li><a href="login.html" id="login-link">Login</a></li>
+      <li><button id="logout-btn" style="display:none;">Logout</button></li>
+    </ul>
+  </nav>
+</header>
+
+<header class="page-header">
+  <h1>Our Travel Accessories</h1>
+  <p>Stylish, durable, and perfect for your adventures!</p>
+</header>
+
+<main>
+  <section id="products-grid" class="products-grid"></section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> GlowRoute. All rights reserved.</p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

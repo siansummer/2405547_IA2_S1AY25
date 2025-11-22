@@ -1,0 +1,43 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlowRoute - Cart</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+<header class="site-header">
+  <nav class="navbar">
+    <a href="index.html" class="logo"><img src="../Assets/logo.png" width="140"></a>
+    <ul class="nav-links">
+      <li><span id="welcome-msg"></span></li>
+      <li><a href="index.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="login.html" id="login-link">Login</a></li>
+      <li><button id="logout-btn" style="display:none;">Logout</button></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1>Your Shopping Cart</h1>
+
+  <section id="cart-items"></section>
+  <section id="cart-summary"></section>
+
+  <div class="cart-buttons">
+    <button id="clear-cart">Clear All</button>
+    <button onclick="window.location.href='checkout.html'">Check Out</button>
+    <button onclick="window.location.href='index.html'">Close</button>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> GlowRoute.</p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

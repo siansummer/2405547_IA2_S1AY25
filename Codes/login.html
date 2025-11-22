@@ -1,0 +1,43 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlowRoute - Login</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo"><img src="../Assets/logo.png" alt="GlowRoute Logo" width="140"></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <h1>Login</h1>
+
+    <form id="login-form" novalidate>
+      <div class="form-row">
+        <label for="login-username">Username</label>
+        <input id="login-username" type="text" required />
+        <small class="error" id="login-feedback"></small>
+      </div>
+
+      <div class="form-row">
+        <label for="login-password">Password</label>
+        <input id="login-password" type="password" required />
+      </div>
+
+      <button class="btn" type="submit">Log in</button>
+      <p>Don't have an account? <a href="register.html">Register here</a>.</p>
+    </form>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>

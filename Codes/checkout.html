@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlowRoute - Checkout</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+<header class="site-header">
+  <nav class="navbar">
+    <a href="index.html" class="logo"><img src="../Assets/logo.png" width="140"></a>
+    <ul class="nav-links">
+      <li><span id="welcome-msg"></span></li>
+      <li><a href="index.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="login.html" id="login-link">Login</a></li>
+      <li><button id="logout-btn" style="display:none;">Logout</button></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <h1>Checkout</h1>
+
+  <section id="checkout-summary"></section>
+
+  <form id="checkout-form" novalidate>
+
+    <h2>Shipping Details</h2>
+
+    <label>Full Name</label>
+    <input id="ship-name" required>
+
+    <label>Address</label>
+    <input id="ship-address" required>
+
+    <label>Email</label>
+    <input id="ship-email" type="email" required>
+
+    <label>Amount Being Paid (USD)</label>
+    <input id="amount-paid" type="number" step="0.01">
+
+    <h2>Payment Information</h2>
+
+    <label>Cardholder Name</label>
+    <input id="card-name" required>
+
+    <label>Card Number</label>
+    <input id="card-number" maxlength="16" required>
+
+    <label>Expiry Date (MM/YY)</label>
+    <input id="card-exp" placeholder="MM/YY" required>
+
+    <label>CVV</label>
+    <input id="card-cvv" maxlength="3" required>
+
+    <div class="checkout-buttons">
+      <button type="button" id="checkout-confirm-btn">Confirm</button>
+      <button type="button" id="checkout-clear-btn">Clear All</button>
+      <button type="button" id="close-btn">Close</button>
+    </div>
+
+    <p id="checkout-feedback"></p>
+  </form>
+</main>
+
+<script src="../script.js"></script>
+</body>
+</html>
